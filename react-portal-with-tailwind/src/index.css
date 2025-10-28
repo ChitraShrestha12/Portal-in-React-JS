@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@layer utilities {
+  a.active {
+    text-decoration: none; /* remove default underline */
+    border-bottom: 2px solid #007bff; /* adds a colored underline */
+    color: #007bff; /* optional: highlight color */
+    transition: border-color 0.3s ease, color 0.3s ease;
+  }
+
+  a.active:hover {
+    border-color: #0056b3; /* darker shade on hover */
+    color: #0056b3;
+  }
+
+  .animate-spin-slow {
+    animation: spin 3s linear infinite;
+  }
+}
